@@ -249,6 +249,10 @@ A YOLOv8-based computer-vision project using Roboflow hosted inference, with dat
 
 - **NVIDIA Developer Program** — Member.
 
+### Additional learning
+
+- **NPTEL — Cryptography:** Coursework and examination track (not presented as a certification).
+
 ### Project presentation
 
 - **AetherDB — Team Echelon:** Prepared and presented an AI-powered database workspace concept covering the problem, proposed natural-language database workflow, technology stack, core features, and expected benefits.
