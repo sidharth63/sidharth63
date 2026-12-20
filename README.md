@@ -1,148 +1,243 @@
-<!--
-Profile README source prepared for the special repository: https://github.com/sidharth63/sidharth63
-Copy this file to README.md in that repository to display it on your GitHub profile.
--->
-
 <div align="center">
 
-<img src="assets/cyber-ai-banner.svg" alt="Cybersecurity and AI banner" width="100%" />
+<img src="assets/cyber-ai-banner.svg" alt="Siddharth Rompicharla — Cybersecurity, AI and Engineering" width="100%" />
 
-# Siddharth Rompicharla
+### Cybersecurity Student · AI & Full-Stack Developer
 
-### Cybersecurity • AI Engineering • Full-Stack Development
+**I build practical products, explore how systems fail, and turn technical curiosity into working software.**
 
-*Building intelligent systems. Exploring security. Turning ideas into useful products.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-sidharth63-111827?style=for-the-badge&logo=github)](https://github.com/sidharth63)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-CTF%20Learner-212C42?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/)
-[![NVIDIA](https://img.shields.io/badge/NVIDIA-Developer%20Program-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://developer.nvidia.com/)
+<a href="https://github.com/sidharth63?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-102a2a?style=for-the-badge&logo=github&logoColor=7cf5c4" alt="Explore repositories"/></a>
+<a href="https://github.com/sidharth63?tab=stars"><img src="https://img.shields.io/badge/OPEN-SOURCE-102a2a?style=for-the-badge&logo=github&logoColor=7cf5c4" alt="Open source"/></a>
+<a href="https://developer.nvidia.com/"><img src="https://img.shields.io/badge/NVIDIA-DEVELOPER%20PROGRAM-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Developer Program"/></a>
 
 </div>
 
 ---
 
-## `whoami`
+## 01 / Operator identity
 
-I'm a Computer Science and Engineering student specializing in **Cybersecurity**. I work across security-focused problem solving, AI-powered applications, and full-stack development.
+~~~console
+siddharth@github:~$ whoami
+Rompicharla Siddharth
+Computer Science & Engineering  /  Cybersecurity
 
-- **Focus:** Cybersecurity, AI applications, backend engineering, and UI/UX.
-- **Learning:** CTF challenges, web security, network analysis, and applied AI.
-- **Community:** NVIDIA Developer Program member.
-- **Approach:** Learn by building, validate assumptions, document the work, and iterate.
+siddharth@github:~$ cat focus.txt
+[+] Cybersecurity and digital investigation
+[+] Applied AI and intelligent product engineering
+[+] Backend systems, APIs and data workflows
+[+] UI/UX for tools people can actually use
 
-## Featured projects
+siddharth@github:~$ echo $PHILOSOPHY
+Evidence over assumptions. Build over hype. Security by design.
+~~~
+
+I’m a CSE student focused on **cybersecurity**, with a builder’s interest in AI-powered applications and full-stack product development. I like moving between investigation and implementation: understanding a problem, designing the workflow, building the system, and documenting what it can—and cannot—do.
+
+## 02 / Mission areas
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### [DeepTrace](https://github.com/sidharth63/SIH_26106)
-AI-powered email threat detection, infrastructure geolocation, and digital forensics intelligence platform.
+### ◈ Security & DFIR
 
-`Python` `FastAPI` `React` `Scikit-learn`
-
-</td>
-<td width="50%" valign="top">
-
-### [AetherDB](https://github.com/sidharth63/AetherDB-)
-Full-stack SQLite workspace with database upload, schema exploration, SQL execution, and an extensible AI assistant architecture.
-
-`React` `FastAPI` `SQLite` `SQLAlchemy`
+- Email and threat analysis
+- Network traffic inspection
+- Web security fundamentals
+- CTF-style hands-on learning
+- Evidence-aware investigation
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### [Vernacular News Fact Checker](https://github.com/sidharth63/Automated-Fact-Checker-for-Vernacular-News)
-Multilingual fact-checking project with a FastAPI backend and a modular frontend/backend structure.
+### ◈ AI & Data Systems
 
-`Python` `FastAPI` `JavaScript`
-
-</td>
-<td width="50%" valign="top">
-
-### [SmartTrip AI](https://github.com/sidharth63/SmartTrip_AI)
-Travel recommendation experience using vector proximity and weighted multi-factor scoring across preferences.
-
-`React` `TypeScript` `Tailwind CSS` `Framer Motion`
+- Applied AI applications
+- NLP and text workflows
+- Vector similarity and scoring
+- Computer vision experiments
+- Database and API design
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### [EcoInnovators PV Detection](https://github.com/sidharth63/TRISOL_ECOINNOVATOR2026)
-Solar photovoltaic panel detection in satellite imagery using a YOLOv8-based model and hosted inference.
+### ◈ Product Engineering
 
-`Python` `YOLOv8` `Roboflow`
-
-</td>
-<td width="50%" valign="top">
-
-### [FLYYY.AI Privacy Gateway](https://github.com/sidharth63/flyyy-ai-privacy-gateway)
-Privacy engineering project exploring PII discovery, tokenization, format-preserving encryption, policy enforcement, and auditability.
-
-`Python` `FastAPI` `React` `Cryptography`
+- React interfaces
+- Python backends
+- Full-stack integration
+- UI/UX and prototyping
+- Documentation and iteration
 
 </td>
 </tr>
 </table>
 
-## Technical toolkit
+## 03 / Selected operations
 
-<div align="center">
+*Six projects. Different problem spaces. One consistent habit: build, test, and learn.*
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 — DEEPTRACE
+
+**Email forensics & threat intelligence**
+
+A forensic workflow for inspecting .eml artifacts, assessing threat signals, reconstructing observed mail relays, enriching infrastructure context, correlating indicators, and generating evidence reports.
+
+**Stack:** Python · FastAPI · React · Scikit-learn
+
+[OPEN PROJECT ↗](https://github.com/sidharth63/SIH_26106) · [LIVE DEMO ↗](https://sih-26106.onrender.com/)
+
+</td>
+<td width="50%" valign="top">
+
+### 02 — FLYYY.AI
+
+**Privacy-preserving data gateway**
+
+Explores PII discovery, format-preserving encryption, tokenization, an AES-256-GCM vault, purpose-based access policies, controlled outbound flows, and tamper-evident audit trails.
+
+**Stack:** Python · FastAPI · React · SQLite · Cryptography
+
+[OPEN PROJECT ↗](https://github.com/sidharth63/flyyy-ai-privacy-gateway)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 — AETHERDB
+
+**AI-assisted database workspace**
+
+A full-stack SQLite workspace for database upload, schema exploration, table browsing, and SQL execution, with a modular AI-agent/tool architecture.
+
+**Stack:** React · FastAPI · SQLAlchemy · SQLite
+
+**Status:** Core workspace documented; advanced AI capabilities remain in progress.
+
+[OPEN PROJECT ↗](https://github.com/sidharth63/AetherDB-)
+
+</td>
+<td width="50%" valign="top">
+
+### 04 — SMARTTRIP AI
+
+**Preference-aware travel recommendations**
+
+Combines vector proximity and weighted scoring across mood, interests, budget, and pace to rank destination suggestions and explain recommendation factors.
+
+**Stack:** React · TypeScript · Tailwind CSS · Framer Motion
+
+[OPEN PROJECT ↗](https://github.com/sidharth63/SmartTrip_AI)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 05 — VERNACULAR FACT CHECKER
+
+**Multilingual statement-checking prototype**
+
+A web workflow for English, Telugu, Hindi, and Tamil, backed by FastAPI. The repository documents the current fact-check logic and demo fallback; real-time integrations and advanced ML verification are roadmap items.
+
+**Stack:** Python · FastAPI · JavaScript
+
+[OPEN PROJECT ↗](https://github.com/sidharth63/Automated-Fact-Checker-for-Vernacular-News)
+
+</td>
+<td width="50%" valign="top">
+
+### 06 — ECOINNOVATORS PV DETECTION
+
+**Solar panel detection in satellite imagery**
+
+A YOLOv8-based computer-vision project using Roboflow hosted inference, with dataset, training configuration, evaluation metrics, and limitations documented in the repository.
+
+**Stack:** Python · YOLOv8 · Roboflow
+
+[OPEN PROJECT ↗](https://github.com/sidharth63/TRISOL_ECOINNOVATOR2026)
+
+</td>
+</tr>
+</table>
+
+## 04 / Technical arsenal
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Languages & application development**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+**Data & infrastructure**
+
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Security & investigation**
+
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![TryHackMe](https://img.shields.io/badge/CTF-Learning-212C42?style=flat-square&logo=tryhackme&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+**Design & collaboration**
+
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
 
-</div>
+</td>
+</tr>
+</table>
 
-## Cybersecurity practice
+## 05 / Recognition & milestones
 
-- Practicing through CTFs and hands-on labs.
-- Exploring network traffic analysis and web application security.
-- Building practical understanding through documented projects and experiments.
+| Signal | Milestone |
+|---|---|
+| 🏆 | **1st Prize** — Tamil Nadu Cyber Crime Hackathon |
+| 🧪 | **HCL AI Code Labs** — Internship experience |
+| ⚡ | **NVIDIA Developer Program** — Member |
+| 📘 | **NPTEL** — Cryptography |
 
-[![TryHackMe](https://img.shields.io/badge/Visit%20TryHackMe-212C42?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/)
+## 06 / Current operating principles
 
-## Highlights
+- **Investigate before concluding.** Treat telemetry and evidence carefully; avoid claims beyond what the data supports.
+- **Build beyond the demo.** Make the setup, architecture, limitations, and next steps understandable.
+- **Make security usable.** A useful tool needs a thoughtful interface as much as a sound technical core.
 
-- **1st Prize** — Tamil Nadu Cyber Crime Hackathon.
-- **Internship** — HCL AI Code Labs.
-- **NVIDIA Developer Program** — Member.
-- **NPTEL** — Cryptography.
-
-## GitHub activity
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sidharth63&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=22C55E&text_color=C9D1D9&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sidharth63&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9)
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=sidharth63&bg_color=0D1117&color=2DD4BF&line=22C55E&point=FFFFFF&area=true&hide_border=true)
-
-</div>
-
----
+## 07 / Find me in the open
 
 <div align="center">
 
-### Let's connect and build something meaningful.
+[![GitHub](https://img.shields.io/badge/GitHub-sidharth63-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sidharth63)
 
-**Explore the repositories • Share feedback • Collaborate**
+**Interested in cybersecurity, AI applications, product engineering, and collaborative builds.**
+
+<sub>Thanks for exploring my work. Pick a repository, inspect the implementation, and share your thoughts.</sub>
 
 </div>
