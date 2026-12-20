@@ -215,14 +215,45 @@ A YOLOv8-based computer-vision project using Roboflow hosted inference, with dat
 </tr>
 </table>
 
-## 05 / Recognition & milestones
+## 05 / Credentials, training & milestones
 
-| Signal | Milestone |
+*Selected credentials and participation records, grouped by what they represent.*
+
+### Internship experience
+
+| Experience | Details |
 |---|---|
-| 🏆 | **1st Prize** — Tamil Nadu Cyber Crime Hackathon |
-| 🧪 | **HCL AI Code Labs** — Internship experience |
-| ⚡ | **NVIDIA Developer Program** — Member |
-| 📘 | **NPTEL** — Cryptography |
+| **HCL Technologies — AI Code Labs** | Completed internship from **15 December 2025 to 20 March 2026**. HCL's completion letter is dated 7 April 2026. |
+
+### Cybersecurity certifications & technical training
+
+| Credential | Issuer / programme | Date |
+|---|---|---|
+| **Certified Cybersecurity Educator Professional (CCEP)** | Red Team Leaders — exam requirements completed and passed | 31 December 2025 |
+| **Cybersecurity Tools and Technologies** | Intel Unnati Lab workshop | July–September 2025 |
+| **Cybersecurity Tools and Framework** | NEC Corporation India, with Edulateral Foundation | July–September 2025 |
+| **International Level Bootcamp on DSA for DeepTech** | Brainovision Solutions India Pvt. Ltd., in association with AICTE and hosted by AVIT | 1–30 May 2026 |
+
+[Verify CCEP credential](https://courses.redteamleaders.com/exam-completion/6a1b2fa7ba7c1860)
+
+### Hackathons, innovation events & participation
+
+| Event | Participation record |
+|---|---|
+| **AI for Bharat 2026 Hackathon** | Certificate of participation — Meerut Coders; issued February 2026 |
+| **UMAGINE TN 2026** | Certificate of participation — 8–9 January 2026; Department of IT & DS, Government of Tamil Nadu, with ELCOT and ICT Academy |
+| **Innovation Sprint — AVIT** | Certificate of participation — 1 April 2026; Edulateral Foundation / Intel Unnati association |
+| **Mind Sprint 2K25** | Participant — 36-hour National Level Hackathon, 11–12 December 2025; PSCMR College of Engineering & Technology, in association with Brainovision |
+
+### Community & developer ecosystem
+
+- **NVIDIA Developer Program** — Member.
+
+### Project presentation
+
+- **AetherDB — Team Echelon:** Prepared and presented an AI-powered database workspace concept covering the problem, proposed natural-language database workflow, technology stack, core features, and expected benefits.
+
+> Participation certificates are listed as participation; they are not represented as competition wins. Training and certification records are kept separate from hackathon participation.
 
 ## 06 / Current operating principles
 
